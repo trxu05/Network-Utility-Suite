@@ -1,0 +1,10 @@
+bin/
+*.o
+*.a
+*.so
+*.dylib
+.DS_Store
+*.swp
+*~
+.vscode/
+.idea/
